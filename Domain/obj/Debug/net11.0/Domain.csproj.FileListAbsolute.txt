@@ -5,6 +5,7 @@ C:\Users\Admin\Desktop\CRM\Domain\obj\Debug\net11.0\Domain.GeneratedMSBuildEdito
 C:\Users\Admin\Desktop\CRM\Domain\obj\Debug\net11.0\Domain.AssemblyInfoInputs.cache
 C:\Users\Admin\Desktop\CRM\Domain\obj\Debug\net11.0\Domain.AssemblyInfo.cs
 C:\Users\Admin\Desktop\CRM\Domain\obj\Debug\net11.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\CRM\Domain\obj\Debug\net11.0\Domain.sourcelink.json
 C:\Users\Admin\Desktop\CRM\Domain\obj\Debug\net11.0\Domain.dll
 C:\Users\Admin\Desktop\CRM\Domain\obj\Debug\net11.0\refint\Domain.dll
 C:\Users\Admin\Desktop\CRM\Domain\obj\Debug\net11.0\Domain.pdb
