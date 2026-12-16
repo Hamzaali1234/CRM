@@ -1,19 +1,27 @@
 using Domain.Interfaces;
 using Infrastructure.Data;
 using Infrastructure.Repository;
+using WebAPI.Middlewares;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
-builder.Services.AddOpenApi();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
 
 builder.Services.AddScoped<ApplicationDbContext>();
+
 builder.Services.AddScoped<ICoursRepository, CoursRepository>();
 
 var app = builder.Build();
 
-app.MapOpenApi();
-app.UseSwaggerUI(o => o.SwaggerEndpoint("/openapi/v1.json", "v1"));
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseMiddleware<RequestLoggingMiddleware>();
 
 app.MapControllers();
 

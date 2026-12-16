@@ -42,7 +42,7 @@ C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\jsmodules\jsmodules.build.manif
 C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\scopedcss\scopedcss.cache
 C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\scopedcss\bundle\Web.styles.css
 C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\compressed\btbo0s4tp9-{0}-tchfgznwy8-tchfgznwy8.gz
-C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\compressed\uxs3n7spzy-{0}-0zh7gao4jb-0zh7gao4jb.gz
+C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\compressed\uxs3n7spzy-{0}-48ovwnfdb8-48ovwnfdb8.gz
 C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\compressed\rv9tes5mb0-{0}-v1vy2to33n-v1vy2to33n.gz
 C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\compressed\aiioojpatt-{0}-ysew0n4kjn-ysew0n4kjn.gz
 C:\Users\Admin\Desktop\CRM\Web\obj\Debug\net11.0\staticwebassets.build.json
